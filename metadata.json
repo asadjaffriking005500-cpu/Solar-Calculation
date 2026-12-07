@@ -1,0 +1,6 @@
+{
+  "name": "Solar Pakistan",
+  "description": "Bijli bill se solar size, kharcha aur bachat jaanein — Pakistan ke liye mobile-first Solar Calculator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

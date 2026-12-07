@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Solar Pakistan</string>
+    <string name="hero_title">Solar Calculator Pakistan</string>
+    <string name="hero_subtitle">Bijli bill se complete solar size, company rates aur har chiz ka kharcha jaanein.</string>
+    <string name="bill_label">Mahana bijli bill (Rs)</string>
+    <string name="bill_placeholder">e.g. 35000</string>
+    <string name="bill_error">Sahi bijli bill (Rs) daalein — kam az kam Rs 500.</string>
+    <string name="city_label">Sheher</string>
+    <string name="system_type_label">System type</string>
+    <string name="calculate_cta">Complete Hisab Karein</string>
+    <string name="result_heading">Aapke liye munasib solar system</string>
+    <string name="comparison_title">Bill pehle vs ab</string>
+    <string name="lead_title">Free quotes lein</string>
+    <string name="name_placeholder">Aapka naam</string>
+    <string name="phone_placeholder">Phone number</string>
+    <string name="whatsapp_cta">WhatsApp par quote bhejein</string>
+    <string name="disclaimer_text">Yeh sirf market andaza hai. Asal qeemat brand, sheher aur installer ke hisab se badalti hai. Kam az kam 3 quotes lein.</string>
+    <string name="toggle_theme_desc">Dark ya Light mode badlein</string>
+    <string name="whatsapp_no_app">WhatsApp ya browser open nahi ho saka. Phone par WhatsApp install karein.</string>
+</resources>
